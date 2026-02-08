@@ -1,0 +1,5 @@
+{
+  "name": "Smart SOP Builder",
+  "description": "An AI-powered application that generates detailed Standard Operating Procedures (SOP) for Government or Corporate sectors, complete with durations, responsibilities, and an interactive flowchart.",
+  "requestFramePermissions": []
+}
